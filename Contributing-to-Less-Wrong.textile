@@ -49,4 +49,4 @@ You should follow the coding style of the existing code.
 [pylons-testing]http://pylonsbook.com/en/1.0/testing.html
 [tickets]https://github.com/tricycle/lesswrong/issues
 [contributions-welcome]https://github.com/tricycle/lesswrong/issues?q=is%3Aopen+is%3Aissue+label%3AContributions-Welcome
-[contributions-leaveittous]https://github.com/tricycle/lesswrong/issues?q=is%3Aopen+is%3Aissue+label%3AContributions-Welcome+label%3AContributions-LeaveItToUs
+[contributions-leaveittous]https://github.com/tricycle/lesswrong/issues?q=is%3Aopen+is%3Aissue+label%3AContributions-LeaveItToUs
