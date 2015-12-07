@@ -13,7 +13,7 @@ If you're new to git and/or GitHub they provide "additional guides":guides cover
 
 h2. Priorities
 
-This is open source, so you get to work on whatever you want to… but we get to choose what to accept into our codebase and onto the site. Our priorities are indicated in the "Google code tickets":tickets. We've labelled as "Contributions-Welcome":contributions-welcome those things we think you wonderful people might want to help us with, and "Contributions-LeaveItToUs":contributions-leaveittous those things that we're either working on, or very opinionated about. All contributions are welcome… but if we're busy with other things our attention will fall more quickly on "welcome":contributions-welcome contributions.
+This is open source, so you get to work on whatever you want to… but we get to choose what to accept into our codebase and onto the site. Our priorities are indicated in the "GitHub issues":tickets. We've labelled as "Contributions-Welcome":contributions-welcome those things we think you wonderful people might want to help us with, and "Contributions-LeaveItToUs":contributions-leaveittous those things that we're either working on, or very opinionated about. All contributions are welcome… but if we're busy with other things our attention will fall more quickly on "welcome":contributions-welcome contributions.
 
 If you choose to work on a particular ticket please make us aware so that we don't double up. The simplest way to notify us is to comment in the issue.
 
@@ -47,6 +47,6 @@ You should follow the coding style of the existing code.
 [guides]http://github.com/guides/home
 [hacking]http://wiki.github.com/tricycle/lesswrong/hacking-on-less-wrong
 [pylons-testing]http://pylonsbook.com/en/1.0/testing.html
-[tickets]http://code.google.com/p/lesswrong/issues/list
-[contributions-welcome]http://code.google.com/p/lesswrong/issues/list?can=2&q=Contributions:Welcome&sort=milestone+priority&colspec=ID%20Type%20Status%20Priority%20Milestone%20Owner%20Summary
-[contributions-leaveittous]http://code.google.com/p/lesswrong/issues/list?can=2&q=Contributions:LeaveItToUs&colspec=ID%20Type%20Status%20Priority%20Milestone%20Owner%20Summary
+[tickets]https://github.com/tricycle/lesswrong/issues
+[contributions-welcome]https://github.com/tricycle/lesswrong/issues?q=is%3Aopen+is%3Aissue+label%3AContributions-Welcome
+[contributions-leaveittous]https://github.com/tricycle/lesswrong/issues?q=is%3Aopen+is%3Aissue+label%3AContributions-Welcome+label%3AContributions-LeaveItToUs
