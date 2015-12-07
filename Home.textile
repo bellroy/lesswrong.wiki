@@ -2,6 +2,6 @@ The code behind the rationalist community at "lesswrong.com":http://lesswrong.co
 
 *To get started developing Less Wrong, follow the instructions in [[Development VM Image]].*
 
-Issues tracked on "Google Code":http://code.google.com/p/lesswrong/. There is a "mailing list for discussion of Less Wrong development":http://groups.google.com/group/lesswrong-dev on Google Groups.
+There is a "mailing list for discussion of Less Wrong development":http://groups.google.com/group/lesswrong-dev on Google Groups.
 
 The "world's coolest":http://blog.reddit.com/2009/03/lesswrong-coolest-use-of-reddit-source.html fork of the "Reddit codebase":http://code.reddit.com/.
