@@ -1,1 +1,0 @@
-If you are reporting a bug or issue please try to be as specific as possible by including the steps taken to encounter/reproduce the problem. Also it may be useful to know what operating system and browser you are using.
