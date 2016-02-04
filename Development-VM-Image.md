@@ -17,7 +17,9 @@ Check out or fork-and-check-out the lesswrong source. Check out the submodules (
     /path/to/lesswrong$ git submodule deinit config/cap-tasks
     /path/to/lesswrong$ git submodule update
 
-The `Vagrantfile` is in the root of the repository. `cd` there and run `vagrant up`, then wait a little. You should now have a running VM, but there's still a couple of things left to do:
+The `Vagrantfile` is in the root of the repository. `cd` there and run `vagrant up`, then wait a little. See [here](http://unix.stackexchange.com/questions/194691/use-virtualbox-provider-by-default-on-fedora-21) if you get the error message "The provider 'libvirt' could not be found, but was requested to back the machine 'default'. Please use a provider that exists.".
+
+You should now have a running VM, but there's still a couple of things left to do:
 
 Lesswrong likes to be served from a given domain. Make an entry in `/etc/hosts`:
 
