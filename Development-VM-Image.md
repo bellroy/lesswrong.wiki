@@ -11,10 +11,13 @@ In the interest of making it easier to contribute code to LessWrong, the Public 
 
 Before you begin, **make sure you're developing on a case-sensitive filesystem**. This is almost certainly the case for GNU/Linux users. People developing on OS X should make a case-sensitive disk image using Disk Utility and keep the checkout inside that image.
 
-Check out or fork-and-check-out the lesswrong source. Check out the submodules (except config/cap-tasks, which is only relevant for production):
+Check out, clone or fork-and-check-out the lesswrong source. Check out the submodules (except config/cap-tasks, which is only relevant for production):
 
     /path/to/lesswrong$ git submodule init
     /path/to/lesswrong$ git submodule deinit config/cap-tasks
+
+If you are planning on merging your work into the master branch and have the necessary credentials to do so, then also run:
+
     /path/to/lesswrong$ git submodule update
 
 The `Vagrantfile` is in the root of the repository. `cd` there and run `vagrant up`, then wait a little. See [here](http://unix.stackexchange.com/questions/194691/use-virtualbox-provider-by-default-on-fedora-21) if you get the error message "The provider 'libvirt' could not be found, but was requested to back the machine 'default'. Please use a provider that exists.".
