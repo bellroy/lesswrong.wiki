@@ -33,6 +33,7 @@ Start the paster server:
 
     /path/to/lesswrong$ vagrant ssh
     vagrant@precise64:~$ cd /vagrant/r2
+    vagrant@precise64:/vagrant/r2$ sudo apt-get install python-pastescript
     vagrant@precise64:/vagrant/r2$ paster serve --reload development.ini
 
 ## Initial Configuration ##
