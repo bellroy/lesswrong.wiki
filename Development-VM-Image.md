@@ -4,6 +4,7 @@ In the interest of making it easier to contribute code to LessWrong, the Public 
 
 ## Install VirtualBox and Vagrant: ##
 
+Note: if you are developing on OS X, you will likely need the older versions Virtual Box 5.0 and Vagrant 1.7.4. There appears to be a bug in later versions that is incompatible with the existing Vagrantfile
 * [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 * [Vagrant](http://downloads.vagrantup.com/)
 
