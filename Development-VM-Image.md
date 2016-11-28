@@ -4,7 +4,7 @@ In the interest of making it easier to contribute code to LessWrong, the Public 
 
 ## Install VirtualBox and Vagrant: ##
 
-Note: if you are developing on OS X, you will likely need the older versions Virtual Box 5.0 and Vagrant 1.7.4. There appears to be a bug in later versions that is incompatible with the existing Vagrantfile
+Note: you will likely need the older versions Virtual Box 5.0 and Vagrant 1.7.4. There appears to be a bug in later versions that is incompatible with the existing Vagrantfile
 * [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 * [Vagrant](http://downloads.vagrantup.com/)
 
@@ -33,8 +33,6 @@ Start the paster server:
 
     /path/to/lesswrong$ vagrant ssh
     vagrant@precise64:~$ cd /vagrant/r2
-    vagrant@precise64:/vagrant/r2$ sudo apt-get install libpq-dev
-    vagrant@precise64:/vagrant/r2$ sudo python setup.py
     vagrant@precise64:/vagrant/r2$ paster serve --reload development.ini
 
 ## Initial Configuration ##
