@@ -2,11 +2,15 @@
 
 In the interest of making it easier to contribute code to LessWrong, the Public Goods Team has commissioned the creation of a virtual machine image configured to host the site. Now, all you have to do is use vagrant to set up the virtual machine and do a little tweaking at the end.
 
-## Install VirtualBox and Vagrant: ##
+## Install VirtualBox, Vagrant, and Ansible: ##
 
 Note: you will likely need the older versions Virtual Box 5.0 and Vagrant 1.7.4. There appears to be a bug in later versions that is incompatible with the existing Vagrantfile
-* [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
-* [Vagrant](http://downloads.vagrantup.com/)
+  * [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+  * [Vagrant](http://downloads.vagrantup.com/)
+  * [Ansible](http://docs.ansible.com/ansible/intro_installation.html)
+      - On some machines you will also need to manually install the Ansible roles:
+
+            sudo ansible-galaxy install geerlingguy.apache azavea.postgresql
 
 ## Make the Virtual Machine: ##
 
@@ -21,7 +25,7 @@ If you are planning on merging your work into the master branch and have the nec
 
     /path/to/lesswrong$ git submodule update
 
-The `Vagrantfile` is in the root of the repository. `cd` there and run `vagrant up`, then wait a little. See [here](http://unix.stackexchange.com/questions/194691/use-virtualbox-provider-by-default-on-fedora-21) if you get the error message "The provider 'libvirt' could not be found, but was requested to back the machine 'default'. Please use a provider that exists.".
+The `Vagrantfile` is in the root of the repository. `cd` there and run `vagrant up`, then wait a little. See [here](http://unix.stackexchange.com/questions/194691/use-virtualbox-provider-by-default-on-fedora-21) if you get the error message "The provider 'libvirt' could not be found, but was requested to back the machine 'default'. Please use a provider that exists.". If you get an error about failing to `become` user postgres, see the instructions above about installing Ansible roles.
 
 You should now have a running VM, but there's still a couple of things left to do:
 
