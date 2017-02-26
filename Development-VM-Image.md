@@ -14,7 +14,7 @@ Note: you will likely need the older versions Virtual Box 5.0 and Vagrant 1.7.4.
 
 ## Make the Virtual Machine: ##
 
-Before you begin, **make sure you're developing on a case-sensitive filesystem**. This is almost certainly the case for GNU/Linux users. People developing on OS X should make a case-sensitive disk image using Disk Utility and keep the checkout inside that image.
+Before you begin, **make sure you're developing on a case-sensitive filesystem**. This is almost certainly the case for GNU/Linux users. People developing on OS X should make a case-sensitive disk image using Disk Utility and keep the checkout inside that image. (Note: there is a [bug in several versions of El Capitan](https://apple.stackexchange.com/questions/217915/how-to-create-a-case-sensitive-filesystem-in-10-11-1) that prevents the Disk Utility application from correctly making a case-sensitive file system. If you are affected by this, you can use [this script](https://gist.github.com/dixson3/8360571) as a work-around.)
 
 Check out, clone or fork-and-check-out the lesswrong source. Check out the submodules (except config/cap-tasks, which is only relevant for production):
 
